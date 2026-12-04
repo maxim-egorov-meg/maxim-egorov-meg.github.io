@@ -1,0 +1,306 @@
+{
+  "site_url": "https://maxim-egorov-meg.github.io",
+  "formspree_id": "mzegpvdp",
+  "email": "",
+  "goatcounter_code": "maxim-egorov-meg",
+  "music_platforms": {
+    "YouTube Music": "https://music.youtube.com/playlist?list=OLAK5uy_n6wrMzfi1C8SeASRbQsPH013fwdjCcu5c",
+    "YouTube · музыка": "https://www.youtube.com/channel/UC1zQjOmT3rFnGgUXvXMCNbg",
+    "Jamendo": "https://www.jamendo.com/artist/358008/maksim-egorov-maxim-egorov-meg?filter=latest",
+    "Apple Music": "https://music.apple.com/us/artist/maxim-egorov/1548264787",
+    "YouTube · видео": "https://www.youtube.com/channel/UCE21oS7irFkdfRqUfmhW2dQ"
+  },
+  "tracks": [
+    {
+      "title": "Just Imagine",
+      "url": "https://music.youtube.com/watch?v=YcFkWWaV0iM",
+      "platform": "YouTube Music",
+      "video_id": "YcFkWWaV0iM",
+      "cover": "music/YcFkWWaV0iM.jpg",
+      "duration": "4:01"
+    },
+    {
+      "title": "Rest in the Source",
+      "url": "https://music.youtube.com/watch?v=B0U4O21_754",
+      "platform": "YouTube Music",
+      "video_id": "B0U4O21_754",
+      "cover": "music/B0U4O21_754.jpg",
+      "duration": "3:57"
+    },
+    {
+      "title": "Silence picked up a couple of sounds",
+      "url": "https://music.youtube.com/watch?v=X6g8_uGLB6c",
+      "platform": "YouTube Music",
+      "video_id": "X6g8_uGLB6c",
+      "cover": "music/X6g8_uGLB6c.jpg",
+      "duration": "1:37"
+    },
+    {
+      "title": "Immutable Flow",
+      "url": "https://music.youtube.com/watch?v=nvd27ltpekk",
+      "platform": "YouTube Music",
+      "video_id": "nvd27ltpekk",
+      "cover": "music/nvd27ltpekk.jpg",
+      "duration": "5:08"
+    },
+    {
+      "title": "Wind & Sand",
+      "url": "https://music.youtube.com/watch?v=c0YBeK_vIYM",
+      "platform": "YouTube Music",
+      "video_id": "c0YBeK_vIYM",
+      "cover": "music/c0YBeK_vIYM.jpg",
+      "duration": "5:23"
+    },
+    {
+      "title": "Translucent-White Alley",
+      "url": "https://music.youtube.com/watch?v=V3Ye7CWRTWM",
+      "platform": "YouTube Music",
+      "video_id": "V3Ye7CWRTWM",
+      "cover": "music/V3Ye7CWRTWM.jpg",
+      "duration": "7:59"
+    },
+    {
+      "title": "Closer than close",
+      "url": "https://music.youtube.com/watch?v=VEFXA-womB0",
+      "platform": "YouTube Music",
+      "video_id": "VEFXA-womB0",
+      "cover": "music/VEFXA-womB0.jpg",
+      "duration": "7:37"
+    },
+    {
+      "title": "Just Light",
+      "url": "https://music.youtube.com/watch?v=jyOaDO_gaC4",
+      "platform": "YouTube Music",
+      "video_id": "jyOaDO_gaC4",
+      "cover": "music/jyOaDO_gaC4.jpg",
+      "duration": "5:30"
+    },
+    {
+      "title": "Endless Way",
+      "url": "https://music.youtube.com/watch?v=CJ0Dam4cEVg",
+      "platform": "YouTube Music",
+      "video_id": "CJ0Dam4cEVg",
+      "cover": "music/CJ0Dam4cEVg.jpg",
+      "duration": "7:19"
+    },
+    {
+      "title": "Free jazz guitar sounds",
+      "url": "https://music.youtube.com/watch?v=WnBFwLd19mI",
+      "platform": "YouTube Music",
+      "video_id": "WnBFwLd19mI",
+      "cover": "music/WnBFwLd19mI.jpg",
+      "duration": "8:59"
+    },
+    {
+      "title": "Illusion of shadow",
+      "url": "https://music.youtube.com/watch?v=n9brKCH7FtY",
+      "platform": "YouTube Music",
+      "video_id": "n9brKCH7FtY",
+      "cover": "music/n9brKCH7FtY.jpg",
+      "duration": "3:49"
+    },
+    {
+      "title": "Once",
+      "url": "https://music.youtube.com/watch?v=f7-HhvHgh74",
+      "platform": "YouTube Music",
+      "video_id": "f7-HhvHgh74",
+      "cover": "music/f7-HhvHgh74.jpg",
+      "duration": "4:41"
+    },
+    {
+      "title": "Spicy bluesy situation",
+      "url": "https://music.youtube.com/watch?v=4auC0x-NLNI",
+      "platform": "YouTube Music",
+      "video_id": "4auC0x-NLNI",
+      "cover": "music/4auC0x-NLNI.jpg",
+      "duration": "3:49"
+    },
+    {
+      "title": "Breath Of The Moment",
+      "url": "https://music.youtube.com/watch?v=KY0ZmQ3u4ko",
+      "platform": "YouTube Music",
+      "video_id": "KY0ZmQ3u4ko",
+      "cover": "music/KY0ZmQ3u4ko.jpg",
+      "duration": "5:50"
+    },
+    {
+      "title": "Night Ocean",
+      "url": "https://music.youtube.com/watch?v=_FJVpAMa0dc",
+      "platform": "YouTube Music",
+      "video_id": "_FJVpAMa0dc",
+      "cover": "music/_FJVpAMa0dc.jpg",
+      "duration": "5:30"
+    },
+    {
+      "title": "Among The Silence",
+      "url": "https://music.youtube.com/watch?v=web6ItpzA7Y",
+      "platform": "YouTube Music",
+      "video_id": "web6ItpzA7Y",
+      "cover": "music/web6ItpzA7Y.jpg",
+      "duration": "8:21"
+    },
+    {
+      "title": "Saturday morning",
+      "url": "https://music.youtube.com/watch?v=r_H5uJjX0WI",
+      "platform": "YouTube Music",
+      "video_id": "r_H5uJjX0WI",
+      "cover": "music/r_H5uJjX0WI.jpg",
+      "duration": "3:23"
+    },
+    {
+      "title": "Fleeting Sounds",
+      "url": "https://music.youtube.com/watch?v=NdBuBNjWkrA",
+      "platform": "YouTube Music",
+      "video_id": "NdBuBNjWkrA",
+      "cover": "music/NdBuBNjWkrA.jpg",
+      "duration": "2:11"
+    },
+    {
+      "title": "Ocean",
+      "url": "https://music.youtube.com/watch?v=BED_0f02LDU",
+      "platform": "YouTube Music",
+      "video_id": "BED_0f02LDU",
+      "cover": "music/BED_0f02LDU.jpg",
+      "duration": "4:21"
+    },
+    {
+      "title": "Evening song",
+      "url": "https://music.youtube.com/watch?v=kCi2f5W7eng",
+      "platform": "YouTube Music",
+      "video_id": "kCi2f5W7eng",
+      "cover": "music/kCi2f5W7eng.jpg",
+      "duration": "5:30"
+    },
+    {
+      "title": "Moscow Nights",
+      "url": "https://music.youtube.com/watch?v=sWqO1N-zP08",
+      "platform": "YouTube Music",
+      "video_id": "sWqO1N-zP08",
+      "cover": "music/sWqO1N-zP08.jpg",
+      "duration": "4:50"
+    },
+    {
+      "title": "November Wind",
+      "url": "https://music.youtube.com/watch?v=GPsNdjjYxgo",
+      "platform": "YouTube Music",
+      "video_id": "GPsNdjjYxgo",
+      "cover": "music/GPsNdjjYxgo.jpg",
+      "duration": "9:31"
+    },
+    {
+      "title": "Catch The Light",
+      "url": "https://music.youtube.com/watch?v=FuSOR_oCzEw",
+      "platform": "YouTube Music",
+      "video_id": "FuSOR_oCzEw",
+      "cover": "music/FuSOR_oCzEw.jpg",
+      "duration": "5:45"
+    },
+    {
+      "title": "Endless Spring",
+      "url": "https://music.youtube.com/watch?v=U-ppPOZ5794",
+      "platform": "YouTube Music",
+      "video_id": "U-ppPOZ5794",
+      "cover": "music/U-ppPOZ5794.jpg",
+      "duration": "4:52"
+    },
+    {
+      "title": "Ray of Sunlight",
+      "url": "https://music.youtube.com/watch?v=K5Jsf1RG-0Y",
+      "platform": "YouTube Music",
+      "video_id": "K5Jsf1RG-0Y",
+      "cover": "music/K5Jsf1RG-0Y.jpg",
+      "duration": "4:07"
+    },
+    {
+      "title": "Splash",
+      "url": "https://music.youtube.com/watch?v=kCMTT3Jcj0s",
+      "platform": "YouTube Music",
+      "video_id": "kCMTT3Jcj0s",
+      "cover": "music/kCMTT3Jcj0s.jpg",
+      "duration": "4:03"
+    },
+    {
+      "title": "Rain Over the Ocean",
+      "url": "https://music.youtube.com/watch?v=U-HQ3H9wiEE",
+      "platform": "YouTube Music",
+      "video_id": "U-HQ3H9wiEE",
+      "cover": "music/U-HQ3H9wiEE.jpg",
+      "duration": "4:24"
+    },
+    {
+      "title": "Sunrise over the desert",
+      "url": "https://music.youtube.com/watch?v=l9G699zUAxY",
+      "platform": "YouTube Music",
+      "video_id": "l9G699zUAxY",
+      "cover": "music/l9G699zUAxY.jpg",
+      "duration": "4:37"
+    },
+    {
+      "title": "Through Mirages",
+      "url": "https://music.youtube.com/watch?v=tkG7GviSEjc",
+      "platform": "YouTube Music",
+      "video_id": "tkG7GviSEjc",
+      "cover": "music/tkG7GviSEjc.jpg",
+      "duration": "7:03"
+    },
+    {
+      "title": "The forgotten door",
+      "url": "https://music.youtube.com/watch?v=XdAQoq5BsVo",
+      "platform": "YouTube Music",
+      "video_id": "XdAQoq5BsVo",
+      "cover": "music/XdAQoq5BsVo.jpg",
+      "duration": "1:36",
+      "poem_id": "2024-01-21-6675"
+    },
+    {
+      "title": "Summertime Spirit",
+      "url": "https://music.youtube.com/watch?v=s1yP4dZq4CE",
+      "platform": "YouTube Music",
+      "video_id": "s1yP4dZq4CE",
+      "cover": "music/s1yP4dZq4CE.jpg",
+      "duration": "6:17"
+    },
+    {
+      "title": "Calm river",
+      "url": "https://music.youtube.com/watch?v=zBW5RetgsFU",
+      "platform": "YouTube Music",
+      "video_id": "zBW5RetgsFU",
+      "cover": "music/zBW5RetgsFU.jpg",
+      "duration": "7:41"
+    },
+    {
+      "title": "Its Own Road",
+      "url": "https://music.youtube.com/watch?v=67QpIvzGy2M",
+      "platform": "YouTube Music",
+      "video_id": "67QpIvzGy2M",
+      "cover": "music/67QpIvzGy2M.jpg",
+      "duration": "4:08"
+    },
+    {
+      "title": "Beyond The Waves",
+      "url": "https://music.youtube.com/watch?v=fgJBdCJWFjM",
+      "platform": "YouTube Music",
+      "video_id": "fgJBdCJWFjM",
+      "cover": "music/fgJBdCJWFjM.jpg",
+      "duration": "3:58"
+    },
+    {
+      "title": "Little Birds",
+      "url": "https://music.youtube.com/watch?v=vRbKOfSvkYw",
+      "platform": "YouTube Music",
+      "video_id": "vRbKOfSvkYw",
+      "cover": "music/vRbKOfSvkYw.jpg",
+      "duration": "7:00"
+    }
+  ],
+  "youtube_playlist": "OLAK5uy_n6wrMzfi1C8SeASRbQsPH013fwdjCcu5c",
+  "public_comments": true,
+  "hakanai_public_key": "d6203a38-ec27-4f95-9ac0-1415d38001f6",
+  "music_playlists": [
+    {
+      "label": "YouTube Music",
+      "id": "OLAK5uy_n6wrMzfi1C8SeASRbQsPH013fwdjCcu5c",
+      "url": "https://music.youtube.com/playlist?list=OLAK5uy_n6wrMzfi1C8SeASRbQsPH013fwdjCcu5c"
+    }
+  ]
+}

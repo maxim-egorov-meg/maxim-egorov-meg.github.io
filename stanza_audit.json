@@ -1,0 +1,424 @@
+{
+  "2017-09-09-4052": {
+    "status": "restored",
+    "basis": "author image + screenshot; original 13 stanzas, heading and signature separated; dot retained",
+    "title": "Это",
+    "source": "https://stihi.ru/2017/09/09/4052",
+    "breaks_after_nonempty_lines": [
+      1,
+      5,
+      9,
+      13,
+      17,
+      21,
+      25,
+      29,
+      33,
+      37,
+      41,
+      46,
+      50,
+      55,
+      56
+    ],
+    "nonempty_lines": 57,
+    "html_blocks": 16,
+    "raster_blank_rows": [
+      1,
+      6,
+      11,
+      16,
+      21,
+      26,
+      31,
+      36,
+      41,
+      46,
+      51,
+      57,
+      62,
+      68,
+      70
+    ],
+    "unchanged_nonempty_lines": true
+  },
+  "2019-10-16-9872": {
+    "status": "restored",
+    "basis": "author original image: signature separated",
+    "title": "Всплеск",
+    "source": "https://stihi.ru/2019/10/16/9872",
+    "breaks_after_nonempty_lines": [
+      8
+    ],
+    "nonempty_lines": 9,
+    "html_blocks": 2,
+    "raster_blank_rows": [
+      8
+    ],
+    "unchanged_nonempty_lines": true
+  },
+  "2020-10-24-8921": {
+    "status": "restored",
+    "basis": "source screenshot: date separated",
+    "title": "Другое",
+    "source": "https://stihi.ru/2020/10/24/8921",
+    "breaks_after_nonempty_lines": [
+      5
+    ],
+    "nonempty_lines": 6,
+    "html_blocks": 2,
+    "raster_blank_rows": [
+      5
+    ],
+    "unchanged_nonempty_lines": true
+  },
+  "2021-01-25-489": {
+    "status": "provisional",
+    "basis": "author confirms second part has three stanzas; boundaries inferred (6/4/4); separator retained",
+    "title": "Серьезность людского жития",
+    "source": "https://stihi.ru/2021/01/25/489",
+    "breaks_after_nonempty_lines": [
+      6,
+      7,
+      13,
+      17
+    ],
+    "nonempty_lines": 21,
+    "html_blocks": 5,
+    "raster_blank_rows": [
+      6,
+      8,
+      15,
+      20
+    ],
+    "unchanged_nonempty_lines": true
+  },
+  "2022-01-22-4526": {
+    "status": "provisional",
+    "basis": "author confirms missing stanza breaks; seven quatrains inferred; signature separated",
+    "title": "Тишина",
+    "source": "https://stihi.ru/2022/01/22/4526",
+    "breaks_after_nonempty_lines": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28
+    ],
+    "nonempty_lines": 29,
+    "html_blocks": 8,
+    "raster_blank_rows": [
+      4,
+      9,
+      14,
+      19,
+      24,
+      29,
+      34
+    ],
+    "unchanged_nonempty_lines": true
+  },
+  "2022-01-26-418": {
+    "status": "restored",
+    "basis": "author previously approved three language blocks; spacing moved into source",
+    "title": "Лишь капля",
+    "source": "https://stihi.ru/2022/01/26/418",
+    "breaks_after_nonempty_lines": [
+      4,
+      8,
+      12
+    ],
+    "nonempty_lines": 13,
+    "html_blocks": 4,
+    "raster_blank_rows": [
+      4,
+      9,
+      14
+    ],
+    "unchanged_nonempty_lines": true
+  },
+  "2024-01-21-6436": {
+    "status": "unverified",
+    "basis": "unchanged; rendered web source does not prove original blank lines",
+    "title": "Без слова",
+    "source": "https://stihi.ru/2024/01/21/6436",
+    "breaks_after_nonempty_lines": [],
+    "nonempty_lines": 6,
+    "html_blocks": 1,
+    "raster_blank_rows": [],
+    "unchanged_nonempty_lines": true
+  },
+  "2024-01-21-6523": {
+    "status": "unverified",
+    "basis": "unchanged; rendered web source does not prove original blank lines",
+    "title": "Вид из тишины",
+    "source": "https://stihi.ru/2024/01/21/6523",
+    "breaks_after_nonempty_lines": [],
+    "nonempty_lines": 4,
+    "html_blocks": 1,
+    "raster_blank_rows": [],
+    "unchanged_nonempty_lines": true
+  },
+  "2024-01-21-6638": {
+    "status": "unverified",
+    "basis": "unchanged; rendered web source does not prove original blank lines",
+    "title": "Бесценная пустошь",
+    "source": "https://stihi.ru/2024/01/21/6638",
+    "breaks_after_nonempty_lines": [],
+    "nonempty_lines": 5,
+    "html_blocks": 1,
+    "raster_blank_rows": [],
+    "unchanged_nonempty_lines": true
+  },
+  "2024-01-21-6675": {
+    "status": "unverified",
+    "basis": "unchanged; rendered web source does not prove original blank lines",
+    "title": "Забытая дверь",
+    "source": "https://stihi.ru/2024/01/21/6675",
+    "breaks_after_nonempty_lines": [],
+    "nonempty_lines": 6,
+    "html_blocks": 1,
+    "raster_blank_rows": [],
+    "unchanged_nonempty_lines": true
+  },
+  "2024-01-21-6724": {
+    "status": "provisional",
+    "basis": "author confirms missing breaks; 3/3/3/4 inferred",
+    "title": "Знатоки всего ни о чём",
+    "source": "https://stihi.ru/2024/01/21/6724",
+    "breaks_after_nonempty_lines": [
+      3,
+      6,
+      9
+    ],
+    "nonempty_lines": 13,
+    "html_blocks": 4,
+    "raster_blank_rows": [
+      3,
+      7,
+      11
+    ],
+    "unchanged_nonempty_lines": true
+  },
+  "2024-01-28-5403": {
+    "status": "provisional",
+    "basis": "author confirms two blocks; boundary inferred",
+    "title": "Всё так",
+    "source": "https://stihi.ru/2024/01/28/5403",
+    "breaks_after_nonempty_lines": [
+      2
+    ],
+    "nonempty_lines": 7,
+    "html_blocks": 2,
+    "raster_blank_rows": [
+      2
+    ],
+    "unchanged_nonempty_lines": true
+  },
+  "2024-02-08-6933": {
+    "status": "confirmed",
+    "basis": "original French graphic",
+    "title": "Au-delà",
+    "source": "https://stihi.ru/2024/02/08/6933",
+    "breaks_after_nonempty_lines": [
+      3,
+      6,
+      9,
+      12,
+      15,
+      18
+    ],
+    "nonempty_lines": 19,
+    "html_blocks": 7,
+    "raster_blank_rows": [
+      3,
+      7,
+      11,
+      15,
+      19,
+      23
+    ],
+    "unchanged_nonempty_lines": true
+  },
+  "2024-05-05-5293": {
+    "status": "provisional",
+    "basis": "author confirms four blocks; four quatrains; first break also verified in screenshot",
+    "title": "Свет",
+    "source": "https://stihi.ru/2024/05/05/5293",
+    "breaks_after_nonempty_lines": [
+      4,
+      8,
+      12,
+      16
+    ],
+    "nonempty_lines": 17,
+    "html_blocks": 5,
+    "raster_blank_rows": [
+      4,
+      9,
+      14,
+      19
+    ],
+    "unchanged_nonempty_lines": true
+  },
+  "2024-08-21-6577": {
+    "status": "provisional",
+    "basis": "author confirms breaks missing; inferred by sense and line structure",
+    "title": "Вне суеты",
+    "source": "https://stihi.ru/2024/08/21/6577",
+    "breaks_after_nonempty_lines": [
+      4,
+      8,
+      12,
+      17,
+      21,
+      25,
+      29,
+      36
+    ],
+    "nonempty_lines": 37,
+    "html_blocks": 9,
+    "raster_blank_rows": [
+      4,
+      9,
+      14,
+      20,
+      25,
+      30,
+      35,
+      43
+    ],
+    "unchanged_nonempty_lines": true
+  },
+  "2024-09-14-283": {
+    "status": "provisional",
+    "basis": "author confirms two blocks; boundary inferred",
+    "title": "То, что всегда здесь",
+    "source": "https://stihi.ru/2024/09/14/283",
+    "breaks_after_nonempty_lines": [
+      4,
+      9
+    ],
+    "nonempty_lines": 10,
+    "html_blocks": 3,
+    "raster_blank_rows": [
+      4,
+      10
+    ],
+    "unchanged_nonempty_lines": true
+  },
+  "2024-10-28-433": {
+    "status": "confirmed",
+    "basis": "author confirms one block",
+    "title": "Терять нечего",
+    "source": "https://stihi.ru/2024/10/28/433",
+    "breaks_after_nonempty_lines": [],
+    "nonempty_lines": 17,
+    "html_blocks": 1,
+    "raster_blank_rows": [],
+    "unchanged_nonempty_lines": true
+  },
+  "2025-03-04-268": {
+    "status": "provisional",
+    "basis": "author estimates six blocks; boundaries inferred, date separated",
+    "title": "Возвращение навсегда",
+    "source": "https://stihi.ru/2025/03/04/268",
+    "breaks_after_nonempty_lines": [
+      12,
+      28,
+      37,
+      45,
+      55,
+      64
+    ],
+    "nonempty_lines": 65,
+    "html_blocks": 7,
+    "raster_blank_rows": [
+      12,
+      29,
+      39,
+      48,
+      59,
+      69
+    ],
+    "unchanged_nonempty_lines": true
+  },
+  "2025-04-20-431": {
+    "status": "provisional",
+    "basis": "first break verified in screenshot; subsequent breaks inferred",
+    "title": "С Праздником!",
+    "source": "https://stihi.ru/2025/04/20/431",
+    "breaks_after_nonempty_lines": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "nonempty_lines": 6,
+    "html_blocks": 5,
+    "raster_blank_rows": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "unchanged_nonempty_lines": true
+  },
+  "2025-12-26-7929": {
+    "status": "confirmed",
+    "basis": "author confirms one block",
+    "title": "Явное",
+    "source": "https://stihi.ru/2025/12/26/7929",
+    "breaks_after_nonempty_lines": [],
+    "nonempty_lines": 22,
+    "html_blocks": 1,
+    "raster_blank_rows": [],
+    "unchanged_nonempty_lines": true
+  },
+  "2026-01-06-8550": {
+    "status": "confirmed",
+    "basis": "author confirms one block",
+    "title": "С Рождеством!",
+    "source": "https://stihi.ru/2026/01/06/8550",
+    "breaks_after_nonempty_lines": [],
+    "nonempty_lines": 23,
+    "html_blocks": 1,
+    "raster_blank_rows": [],
+    "unchanged_nonempty_lines": true
+  },
+  "2026-01-09-3284": {
+    "status": "confirmed",
+    "basis": "author confirms one block",
+    "title": "Возвращение",
+    "source": "https://stihi.ru/2026/01/09/3284",
+    "breaks_after_nonempty_lines": [],
+    "nonempty_lines": 13,
+    "html_blocks": 1,
+    "raster_blank_rows": [],
+    "unchanged_nonempty_lines": true
+  },
+  "2026-01-09-4524": {
+    "status": "confirmed",
+    "basis": "author confirms one block",
+    "title": "Из раза в раз",
+    "source": "https://stihi.ru/2026/01/09/4524",
+    "breaks_after_nonempty_lines": [],
+    "nonempty_lines": 24,
+    "html_blocks": 1,
+    "raster_blank_rows": [],
+    "unchanged_nonempty_lines": true
+  },
+  "2026-01-11-3728": {
+    "status": "confirmed",
+    "basis": "author confirms one block",
+    "title": "Шутка музыканта",
+    "source": "https://stihi.ru/2026/01/11/3728",
+    "breaks_after_nonempty_lines": [],
+    "nonempty_lines": 10,
+    "html_blocks": 1,
+    "raster_blank_rows": [],
+    "unchanged_nonempty_lines": true
+  }
+}

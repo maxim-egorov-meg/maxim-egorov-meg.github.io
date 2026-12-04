@@ -1,0 +1,11 @@
+{
+  "poem_viewports": 120,
+  "index_music_viewports": 10,
+  "javascript_errors": [],
+  "local_preview": "set_content; URL navigation blocked by environment",
+  "source_stanza_verification": "partial; see stanza_audit.json",
+  "direct_tracks": 35,
+  "player_removed": true,
+  "unchanged_nonempty_lines": 24,
+  "cards": 24
+}

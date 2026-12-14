@@ -123,6 +123,7 @@ if SITE:
         u=ET.SubElement(root,'{'+ns+'}url');ET.SubElement(u,'{'+ns+'}loc').text=SITE+('/' if page=='index.html' else '/'+page)
         for i in imgs:ET.SubElement(ET.SubElement(u,'{'+imns+'}image'),'{'+imns+'}loc').text=SITE+'/assets/images/'+i['file']
     ET.ElementTree(root).write(OUT/'sitemap.xml',encoding='utf-8',xml_declaration=True)
+    save('sitemap.txt','\n'.join(u.find('{'+ns+'}loc').text for u in root)+'\n')
 if '--preview' in __import__('sys').argv:
     sections=[('home',index_body(True)),('music-page','<main class="standalone"><a class="return" href="index.html">← К списку</a>'+music_body(True)+'</main>')]
     for i,p in enumerate(P):

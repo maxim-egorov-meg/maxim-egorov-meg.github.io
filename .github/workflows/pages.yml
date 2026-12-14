@@ -72,7 +72,7 @@ jobs:
           Path('indexnow-current.json').write_text(json.dumps(state, sort_keys=True), encoding='utf-8')
           print(f'Snapshot: {len(state)} URLs')
           PYTHON
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: indexnow-current-v1
           path: indexnow-current.json
@@ -100,7 +100,7 @@ jobs:
       actions: read
       contents: read
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v7
         with:
           name: indexnow-current-v1
       - name: Notify IndexNow after deployment
@@ -172,7 +172,7 @@ jobs:
               print('No changes: no IndexNow request')
           Path('indexnow-accepted.json').write_text(json.dumps(current, sort_keys=True), encoding='utf-8')
           PYTHON
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: indexnow-accepted-v1
           path: indexnow-accepted.json

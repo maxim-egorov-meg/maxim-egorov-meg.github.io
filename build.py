@@ -116,7 +116,8 @@ save('music.html',html('music.html','Музыка — '+LATIN,'Музыкаль�
 save('poems.txt','\n\n'+'\n\n'.join(f'{p["title"]}\n{p["text"]}\n{p["date"]}\n{p["source"]}' for p in P))
 save('poems.json',json.dumps(P,ensure_ascii=False,indent=2))
 save('music.json',json.dumps(C['tracks'],ensure_ascii=False,indent=2))
-save('robots.txt','User-agent: *\nAllow: /\n'+(f'Sitemap: {SITE}/sitemap.xml\n' if SITE else ''))
+save('robots.txt','User-agent: *\nAllow: /\n'+(f'Sitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/sitemap.txt\n' if SITE else ''))
+if SITE: save('d5294d17e4c95f01efbf2d84249ffd40.txt','d5294d17e4c95f01efbf2d84249ffd40')
 if SITE:
     ns='http://www.sitemaps.org/schemas/sitemap/0.9'; imns='http://www.google.com/schemas/sitemap-image/1.1';ET.register_namespace('',ns);ET.register_namespace('image',imns); root=ET.Element('{'+ns+'}urlset')
     for page,imgs in [('index.html',[]),('music.html',[{'file':t['cover']} for t in C['tracks'] if t.get('cover')])]+[(p['id']+'.html',p['images']) for p in P]:

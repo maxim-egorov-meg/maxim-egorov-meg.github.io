@@ -51,7 +51,7 @@ def counter(page,preview=False):
     if not code:return ''
     return f'<span class="counter" data-counter="{E(page)}" hidden aria-label="Просмотры">{EYE}<span></span></span>'
 def footer(page,preview=False):
-    return f'<footer><div class="footrow"><span class="footname"><img class="portrait" width="64" height="64" alt="" src="{imgsrc("portrait.jpg",preview)}">{AUTHOR} · {LATIN}</span><span class="footlinks">'+('' if preview else '<a href="poems.txt">TXT</a>')+counter('TOTAL',preview)+'</span></div>'+contact(preview)+'</footer>'
+    return f'<footer><div class="footrow"><span class="footname"><img class="portrait" width="64" height="64" alt="Портрет Максима Егорова" src="{imgsrc("portrait.jpg",preview)}">{AUTHOR} · {LATIN}</span><span class="footlinks">'+('' if preview else '<a href="poems.txt">TXT</a>')+counter('TOTAL',preview)+'</span></div>'+contact(preview)+'</footer>'
 def comments(p):
     path=ROOT/'comments'/(p['id']+'.json')
     if not path.is_file():return ''
@@ -82,7 +82,7 @@ def music_body(preview=False):
     rows=[]
     for t in C['tracks']:
         if not t.get('url'):continue
-        cover=t.get('cover'); cover_html=f'<img width="64" height="64" class="track-cover" loading="lazy" decoding="async" src="{imgsrc(cover,preview)}" alt="">' if cover else ''
+        cover=t.get('cover'); cover_html=f'<img width="64" height="64" class="track-cover" loading="lazy" decoding="async" src="{imgsrc(cover,preview)}" alt="Обложка композиции «{E(t["title"])}»">' if cover else ''
         rows.append(f'<li><a class="track-link" href="{E(t["url"])}">{cover_html}<span class="track-title">{E(t["title"])}</span><span class="track-time">{E(t.get("duration",""))}</span><span class="track-arrow" aria-hidden="true">↗</span></a></li>')
     return '<section id="music" class="music"><h1>Музыка</h1><div class="platforms">'+links+'</div>'+player+'<ul class="tracks" aria-label="Композиции YouTube Music">'+''.join(rows)+'</ul></section>'
 def meta(page,title,desc,lang,structured=None,image=None):
